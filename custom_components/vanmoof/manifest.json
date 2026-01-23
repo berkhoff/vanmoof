@@ -1,0 +1,12 @@
+{
+  "domain": "vanmoof",
+  "name": "Integration blueprint",
+  "codeowners": [
+    "@berkhoff"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/berkhoff/vanmoof.git",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/berkhoff/vanmoof.git/issues",
+  "version": "0.1.0"
+}
